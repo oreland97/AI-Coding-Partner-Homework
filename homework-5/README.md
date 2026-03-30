@@ -1,8 +1,8 @@
 # 🔌 Homework 5: Configure MCP Servers
 
-> **Student Name**: [Your Name]
-> **Date Submitted**: [Date]
-> **AI Tools Used**: GitHub Copilot, Claude
+> **Student Name**: Andrii Orel
+> **Date Submitted**: 30.3.2026
+> **AI Tools Used**: Claude
 
 ---
 
